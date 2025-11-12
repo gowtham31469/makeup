@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brindha - Makeup Artist & Beauty Specialist</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#C38D9E', // Pastel Maroon / Dusty Rose
+              'primary-dark': '#B56576', // Darker shade for hover
+              'primary-light': '#F9F4F6', // Very light background tint
+              'accent': '#A78BFA', // violet-400
+              'accent-light': '#F5F3FF', // violet-50
+              'text-dark': '#374151', // gray-700
+              'text-light': '#6B7280', // gray-500
+              'insta-purple': '#8134AF',
+              'insta-pink': '#DD2A7B',
+              'insta-orange': '#F58529',
+            }
+          }
+        }
+      }
+    </script>
+</head>
+<body class="font-['Poppins'] text-text-dark">
+    <!-- Hero Section (Slider) -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center bg-primary-light overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-30 z-10 pointer-events-none"></div>
+        <div class="relative w-full h-screen z-20 flex items-center justify-center">
+            <div id="hero-slider" class="relative w-full h-screen flex items-center justify-center overflow-hidden">
+                <!-- Slides -->
+                <div class="hero-slide absolute inset-0 transition-opacity duration-700 opacity-100" style="z-index:2;">
+                    <img src="images/hero/white.JPEG" alt="Hero Slide 1" class="w-full h-full object-cover object-center" />
+                </div>
+                <div class="hero-slide absolute inset-0 transition-opacity duration-700 opacity-0" style="z-index:1;">
+                    <img src="images/hero/pexels-ram-rawat-327513549-13966970.jpg" alt="Hero Slide 2" class="w-full h-full object-cover object-center" />
+                </div>
+                <div class="hero-slide absolute inset-0 transition-opacity duration-700 opacity-0" style="z-index:1;">
+                    <img src="images/hero/pexels-vikashkr50-27103969.jpg" alt="Hero Slide 3" class="w-full h-full object-cover object-center" />
+                </div>
+                <!-- Slider Controls -->
+                <button id="hero-prev" aria-label="Previous Slide" class="absolute left-6 top-1/2 -translate-y-1/2 bg-white bg-opacity-70 hover:bg-primary hover:text-white text-primary rounded-full p-4 shadow-lg z-50 pointer-events-auto transition-all duration-200 text-2xl"><i class="fas fa-chevron-left"></i></button>
+                <button id="hero-next" aria-label="Next Slide" class="absolute right-6 top-1/2 -translate-y-1/2 bg-white bg-opacity-70 hover:bg-primary hover:text-white text-primary rounded-full p-4 shadow-lg z-50 pointer-events-auto transition-all duration-200 text-2xl"><i class="fas fa-chevron-right"></i></button>
+                <!-- Dots -->
+                <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex space-x-3 z-30">
+                    <button class="hero-dot w-4 h-4 rounded-full bg-white bg-opacity-70 hover:bg-primary transition-all border-2 border-white"></button>
+                    <button class="hero-dot w-4 h-4 rounded-full bg-white bg-opacity-70 hover:bg-primary transition-all border-2 border-white"></button>
+                    <button class="hero-dot w-4 h-4 rounded-full bg-white bg-opacity-70 hover:bg-primary transition-all border-2 border-white"></button>
+                </div>
+            </div>
+            <!-- Hero Content -->
+            <div class="absolute inset-0 flex flex-col items-center justify-center z-30 text-center px-4">
+                <h1 class="text-5xl md:text-7xl font-['Playfair_Display'] font-bold text-white mb-4 drop-shadow-lg">Brindha</h1>
+                <p class="text-xl md:text-2xl text-white mb-8 drop-shadow">Makeup Artist & Beauty Specialist</p>
+                <a href="#contact" class="bg-primary text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-primary transition duration-300 shadow-lg border-2 border-primary text-lg">Book Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="images/brindha.png" alt="Brindha" class="rounded-lg shadow-xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-['Playfair_Display'] font-bold mb-6">About Me</h2>
+                    <p class="text-text-light mb-6">
+                        With over 3 years of experience in the beauty industry, I specialize in crafting elegant and flawless looks that highlight your natural beauty. My dedication to precision and passion for makeup ensures every client feels confident, radiant, and celebrated.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="p-4 bg-primary-light rounded-lg">
+                            <i class="fas fa-brush text-primary text-2xl mb-2"></i>
+                            <h3 class="font-semibold">Bridal Makeup</h3>
+                        </div>
+                        <div class="p-4 bg-accent-light rounded-lg">
+                            <i class="fas fa-magic text-accent text-2xl mb-2"></i>
+                            <h3 class="font-semibold">Special Occasions</h3>
+                        </div>
+                        <div class="p-4 bg-primary-light rounded-lg">
+                            <i class="fas fa-glass-cheers text-primary text-2xl mb-2"></i>
+                            <h3 class="font-semibold">Party Makeup</h3>
+                        </div>
+                        <div class="p-4 bg-accent-light rounded-lg">
+                            <i class="fas fa-camera text-accent text-2xl mb-2"></i>
+                            <h3 class="font-semibold">Photo Shoots</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gradient-to-br from-accent-light to-white">
+        <div class="container mx-auto px-4">
+            <!-- Section Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-['Playfair_Display'] font-bold mb-6 text-primary">My Services</h2>
+                <p class="text-xl text-text-light max-w-3xl mx-auto">Transform your beauty with professional makeup artistry and hairstyling services. Each look is crafted with precision, creativity, and your unique style in mind.</p>
+            </div>
+
+            <!-- Service Categories -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Celebrity Makeup -->
+                <div class="group bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-500 border border-gray-100 relative">
+                    <div class="relative z-10">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                <i class="fas fa-crown text-white text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-3 text-text-dark">Celebrity Makeup</h3>
+                            <div class="w-16 h-1 bg-primary mx-auto mb-4 rounded-full"></div>
+                        </div>
+                        <p class="text-text-light text-center mb-6 leading-relaxed">Red carpet glamour and high-profile event makeup that ensures you shine like a star. Perfect for special events, photoshoots, and occasions where you want to make a statement.</p>
+                        <ul class="text-sm text-text-light space-y-3 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Professional camera-ready finish</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Long-lasting formulas</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Customized to your style</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Touch-up kit included</li>
+                        </ul>
+                        <div class="text-center">
+                            <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold">Starting from ₹3,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Eye Makeup -->
+                <div class="group bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-500 border border-gray-100 relative">
+                    <div class="relative z-10">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-accent rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                <i class="fas fa-eye text-white text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-3 text-text-dark">Eye Makeup</h3>
+                            <div class="w-16 h-1 bg-accent mx-auto mb-4 rounded-full"></div>
+                        </div>
+                        <p class="text-text-light text-center mb-6 leading-relaxed">Transform your eyes with stunning eye makeup techniques. From natural looks to dramatic smokey eyes, I'll enhance your natural beauty and make your eyes the focal point.</p>
+                        <ul class="text-sm text-text-light space-y-3 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-accent mr-3 text-lg"></i>Smokey eye techniques</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-accent mr-3 text-lg"></i>Natural eye enhancement</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-accent mr-3 text-lg"></i>False lash application</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-accent mr-3 text-lg"></i>Waterproof formulas</li>
+                        </ul>
+                        <div class="text-center">
+                            <span class="inline-block bg-accent-light text-accent px-4 py-2 rounded-full text-sm font-semibold">Starting from ₹1,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bridal Makeup -->
+                <div class="group bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-500 border border-gray-100 relative">
+                    <div class="relative z-10">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                <i class="fas fa-heart text-white text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-3 text-text-dark">Bridal Makeup</h3>
+                            <div class="w-16 h-1 bg-primary mx-auto mb-4 rounded-full"></div>
+                        </div>
+                        <p class="text-text-light text-center mb-6 leading-relaxed">Your wedding day deserves perfection. I specialize in creating timeless, elegant bridal looks that will make you feel beautiful and confident throughout your special day.</p>
+                        <ul class="text-sm text-text-light space-y-3 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Traditional & modern styles</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Long-lasting formulas</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Pre-wedding consultation</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Touch-up services</li>
+                        </ul>
+                        <div class="text-center">
+                            <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold">Starting from ₹8,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hairdo -->
+                <div class="group bg-white p-8 rounded-3xl shadow-lg hover:shadow-xl transition-all duration-500 border border-gray-100 relative">
+                    <div class="relative z-10">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-primary rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                <i class="fas fa-magic text-white text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-3 text-text-dark">Hairdo</h3>
+                            <div class="w-16 h-1 bg-primary mx-auto mb-4 rounded-full"></div>
+                        </div>
+                        <p class="text-text-light text-center mb-6 leading-relaxed">Specialized hairdo services for traditional and cultural occasions. Perfect for festivals, ceremonies, and events where you want to showcase cultural elegance and beauty.</p>
+                        <ul class="text-sm text-text-light space-y-3 mb-6">
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Traditional styles</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Flower & jewelry styling</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Cultural authenticity</li>
+                            <li class="flex items-center"><i class="fas fa-check-circle text-primary mr-3 text-lg"></i>Accessories included</li>
+                        </ul>
+                        <div class="text-center">
+                            <span class="inline-block bg-primary/10 text-primary px-4 py-2 rounded-full text-sm font-semibold">Starting from ₹2,500</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Consultation Card -->
+                <div class="group bg-primary p-8 rounded-3xl shadow-2xl text-white relative overflow-hidden">
+                    <div class="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                    <div class="relative z-10">
+                        <div class="text-center mb-6">
+                            <div class="w-20 h-20 bg-white/20 backdrop-blur-sm rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform duration-300 shadow-lg">
+                                <i class="fas fa-comments text-white text-3xl"></i>
+                            </div>
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-3">Free Consultation</h3>
+                            <div class="w-16 h-1 bg-white/50 mx-auto mb-4 rounded-full"></div>
+                        </div>
+                        <p class="text-center mb-6 opacity-90 leading-relaxed">Not sure which service is right for you? Let's discuss your needs and create a personalized beauty plan together. Book your free consultation today!</p>
+                        <ul class="text-sm space-y-3 mb-6 opacity-90">
+                            <li class="flex items-center"><i class="fas fa-gift text-white mr-3 text-lg"></i>Complimentary consultation</li>
+                            <li class="flex items-center"><i class="fas fa-clock text-white mr-3 text-lg"></i>Pre-event trial available</li>
+                            <li class="flex items-center"><i class="fas fa-star text-white mr-3 text-lg"></i>Personalized recommendations</li>
+                        </ul>
+                        <div class="text-center">
+                            <a href="#contact" class="bg-white text-primary px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300 inline-block shadow-lg hover:shadow-xl transform hover:-translate-y-1">Book Consultation</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Info Section -->
+            <!-- <div class="bg-white rounded-3xl shadow-lg p-8 border border-gray-100">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-primary-light rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-clock text-primary text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">Flexible Timing</h4>
+                        <p class="text-text-light text-sm">Available for early morning and late evening appointments</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-accent-light rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-home text-accent text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">Home Service</h4>
+                        <p class="text-text-light text-sm">Professional service at your convenience</p>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                            <i class="fas fa-shield-alt text-green-700 text-2xl"></i>
+                        </div>
+                        <h4 class="font-semibold text-lg mb-2">Hygiene First</h4>
+                        <p class="text-text-light text-sm">All tools and products are sanitized</p>
+                    </div>
+                </div>
+            </div> -->
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-['Playfair_Display'] font-bold text-center mb-12">Portfolio</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/IMG_4530.JPG" 
+                        alt="Bridal Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Glamorous</h3>
+                            <p class="text-sm">Bold and beautiful statement look</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/IMG_5768.JPEG" 
+                        alt="Evening Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Charming Engagement Glow</h3>
+                            <p class="text-sm">Perfect for special occasions</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/5b.jpeg" 
+                        alt="Natural Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Natural Beauty</h3>
+                            <p class="text-sm">Enhancing your natural features</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/7.jpeg" 
+                        alt="Glamorous Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Bridal Makeup</h3>
+                            <p class="text-sm">Elegant and timeless bridal look</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/IMG_7535.JPEG" 
+                        alt="Editorial Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Editorial</h3>
+                            <p class="text-sm">High-fashion magazine style</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/6.jpeg" 
+                        alt="Special Occasion Makeup" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Special Occasion</h3>
+                            <p class="text-sm">Customized for your event</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/2.jpeg" 
+                        alt="Glamorous Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Glam Reception Vibes</h3>
+                            <p class="text-sm">Modern, luxurious, and picture-perfect</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/8.jpeg" 
+                        alt="Editorial Makeup Look" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Stunning Bridal Glam</h3>
+                            <p class="text-sm">Bold eyes, glowing skin, lasting beauty</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="portfolio-item group relative">
+                    <img src="images/portfolio/9.jpeg" 
+                        alt="Special Occasion Makeup" 
+                        class="rounded-lg cursor-pointer hover:opacity-90 transition duration-300 w-full h-[400px] object-cover"
+                        loading="lazy">
+                    <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-50 transition-all duration-300 flex items-end">
+                        <div class="p-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                            <h3 class="font-['Playfair_Display'] text-xl font-semibold">Radiant Evening Glow</h3>
+                            <p class="text-sm">Soft glam that shines all night</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-['Playfair_Display'] font-bold text-center mb-12">Client Reviews</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-primary-light p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 flex flex-col items-start">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl"></i>
+                    </div>
+                    <blockquote class="italic text-lg text-text-dark font-['Playfair_Display'] mb-6">"Brindha made my concert day absolutely stunning! Her flawless makeup skills and calm presence gave me the confidence to shine on stage."</blockquote>
+                    <div class="mt-auto">
+                        <span class="font-bold text-lg text-primary">– Vrusha</span>
+                    </div>
+                </div>
+                <div class="bg-primary-light p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 flex flex-col items-start">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl"></i>
+                    </div>
+                    <blockquote class="italic text-lg text-text-dark font-['Playfair_Display'] mb-6">"Loved the makeup, hairstyle, and saree draping! I really appreciated how you took your time and asked for my opinion throughout. Thank you for the lovely service."</blockquote>
+                    <div class="mt-auto">
+                        <span class="font-bold text-lg text-primary">– Gopika</span>
+                    </div>
+                </div>
+                <div class="bg-primary-light p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-2xl transition-all duration-300 flex flex-col items-start">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl mr-1"></i>
+                        <i class="fas fa-star text-yellow-400 text-2xl"></i>
+                    </div>
+                    <blockquote class="italic text-lg text-text-dark font-['Playfair_Display'] mb-6">"Brindha, you truly made me feel like a princess on my wedding day! The makeup was flawless, elegant, and lasted all day—everyone couldn't stop complimenting my look!"</blockquote>
+                    <div class="mt-auto">
+                        <span class="font-bold text-lg text-primary">– Saranya</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <!-- <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-['Playfair_Display'] font-bold text-center mb-8">Get in Touch</h2>
+            <div class="max-w-2xl mx-auto mb-8 text-center">
+                <p class="text-lg text-gray-700 mb-6">For quick bookings or questions, call me directly! I'm always happy to chat and help you look your best for any occasion.</p>
+                <a href="tel:+919361885909" class="inline-block bg-brand text-white px-8 py-3 rounded-full font-semibold text-lg shadow-lg hover:bg-white hover:text-brand border-2 border-brand transition duration-300 mb-4">Call Now</a>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Social Media Footer -->
+    <!-- <footer class="py-8 bg-white border-t">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center space-x-6">
+                <a href="https://www.instagram.com/brindha_makeupartistry_/" target="_blank" class="text-brand hover:text-white hover:bg-brand rounded-full p-2 text-2xl transition-colors duration-300">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            
+                <a href="https://wa.me/+919361885909" target="_blank" class="text-green-600 hover:text-white hover:bg-brand rounded-full p-2 text-2xl transition-colors duration-300">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </footer> -->
+
+    <!-- Combined Contact & Footer Section -->
+    <section id="contact" class="bg-accent-light text-text-dark py-20">
+        <div class="container mx-auto px-4">
+            <!-- Contact Header -->
+            <div class="text-center mb-16">
+                <h2 class="text-5xl font-['Playfair_Display'] font-bold mb-6 text-primary">Get in Touch</h2>
+                <p class="text-xl text-text-light max-w-3xl mx-auto">Ready to transform your beauty? Let's create something magical together. I'm here to make you feel confident and beautiful for any occasion.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+                <!-- Contact Information -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-lg h-full">
+                        <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-8 text-center">Contact Details</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-phone text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-lg">Phone</p>
+                                    <a href="tel:+919361885909" class="text-text-light hover:text-primary transition-colors text-lg">+91 93618 85909</a>
+                                </div>
+                            </div>
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-envelope text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-lg">Email</p>
+                                    <a href="mailto:brindhamua@gmail.com" class="text-text-light hover:text-primary transition-colors">brindhagan@gmail.com</a>
+                                </div>
+                            </div>
+                            <!-- <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-map-marker-alt text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-lg">Location</p>
+                                    <p class="text-text-light">Chennai, Tamil Nadu</p>
+                                </div>
+                            </div> -->
+                            <div class="flex items-center space-x-4">
+                                <div class="w-12 h-12 bg-primary/20 rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-clock text-xl text-primary"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-lg">Timing</p>
+                                    <p class="text-text-light">By Appointment</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Contact & Social -->
+                <div class="lg:col-span-2">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <!-- Quick Contact -->
+                        <div class="bg-white rounded-3xl p-8 border border-gray-200 shadow-lg">
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-6 text-center">Quick Contact</h3>
+                            <div class="space-y-6">
+                                <div class="text-center">
+                                    <p class="text-text-light mb-4">For immediate bookings and inquiries</p>
+                                    <a href="tel:+919361885909" class="inline-block bg-primary text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg hover:bg-primary-dark transition duration-300 transform hover:-translate-y-1">
+                                        <i class="fas fa-phone mr-2"></i>Call Now
+                                    </a>
+                                </div>
+                                <div class="text-center">
+                                    <p class="text-text-light mb-4">WhatsApp for quick chat</p>
+                                    <a href="https://wa.me/+919361885909" target="_blank" class="inline-block bg-green-500 text-white px-8 py-4 rounded-full font-semibold text-lg shadow-lg hover:bg-green-600 transition duration-300 transform hover:-translate-y-1">
+                                        <i class="fab fa-whatsapp mr-2"></i>WhatsApp
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="bg-white rounded-3xl p-8 border-gray-200 shadow-lg">
+                            <h3 class="text-2xl font-['Playfair_Display'] font-semibold mb-6 text-center">Follow Me</h3>
+                            <div class="space-y-4">
+                                <a href="https://www.instagram.com/brindha_makeupartistry_/" target="_blank" 
+                                class="flex items-center justify-center space-x-3 w-full bg-gradient-to-r from-insta-purple via-insta-pink to-insta-orange text-white px-6 py-4 rounded-full font-semibold shadow-lg hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                                    <i class="fab fa-instagram text-2xl"></i>
+                                    <span>Instagram</span>
+                                </a>
+                                <div class="text-center">
+                                    <p class="text-text-light text-sm mb-4">See my latest work and behind-the-scenes</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Copyright -->
+            <div class="mt-8 pt-6 border-t border-primary/20 text-center">
+                <p class="text-text-light">
+                    © 2025 Brindha Makeup Artistry. All rights reserved. | 
+                    <span class="text-text-dark font-semibold">Professional Beauty Services</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
